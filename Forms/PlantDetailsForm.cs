@@ -50,7 +50,7 @@ namespace PlantPal.Forms
                 btnWater.Visible = false;
             }
 
-            cmbType_SelectedIndexChanged(null!, EventArgs.Empty);
+            CmbType_SelectedIndexChanged(null!, EventArgs.Empty);
         }
 
         private void CmbType_SelectedIndexChanged(object sender, EventArgs e)
